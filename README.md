@@ -6,13 +6,6 @@ Built in Python with a CustomTkinter interface, SQLite for storage, and the Groq
 
 ---
 
-## Screenshot
-
-<!-- Add a screenshot of the running app here, then delete this comment -->
-![College AI Assistant](docs/screenshot.png)
-
----
-
 ## What it does
 
 Type a question in plain English. The assistant turns it into SQL, validates that SQL against a security layer, executes it read-only, and formats the result as a table.
